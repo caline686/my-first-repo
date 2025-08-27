@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #a1c4fd, #c2e9fb);
+      margin: 0;
+      padding: 40px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .form1 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    input[type="text"],
+    input[type="number"],
+    input[type="date"],
+    input[type="file"] {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      box-sizing: border-box;
+    }
+
+    .form2 {
+      margin-bottom: 20px;
+    }
+
+    .gender,
+    .level {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      margin-top: 5px;
+    }
+
+    .uploading {
+      margin-top: 10px;
+    }
+
+    .submit-btn {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    button {
+      background: linear-gradient(to right, #8e2de2, #4a00e0);
+      color: white;
+      padding: 12px 30px;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      opacity: 0.9;
+    }
+
+
+
+
+    button {
+  width: 100%; /* Makes it stretch across the container */
+  background: linear-gradient(135deg, #dbeafe, #60a5fa, #1e3a8a); /* Blue + white gradient */
+  color: white;
+  padding: 15px 0;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+button:hover {
+  opacity: 0.95;
+  transform: scale(1.02);
+}
+
+
+    
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Registration Form</h2>
+    <form>
+      <div class="form1">
+        
+        <div>
+          <div class="form2">
+            <label>First Name</label>
+            <input type="text" placeholder="Enter your name"required>
+          </div>
+
+          <div class="form2">
+            <label>Father's Name</label>
+            <input type="text" placeholder="Enter your his name"required>
+          </div>
+
+          <div class="form2">
+            <label>Mother's Name</label>
+            <input type="text" placeholder="Enter her name"required>
+          </div>
+
+          <div class="form2">
+            <label>Birth date</label>
+            <input type="date" placeholder="Enter your birth date"required>
+          </div>
+
+          <div class="form2">
+            <label>Former School</label>
+            <input type="text" placeholder="Enter the former school"required>
+          </div>
+
+          <div class="form2">
+            <label>Gender</label>
+            <div class="gender">
+              <label><input type="radio" name="gender" value="male"required> Male</label>
+              <label><input type="radio" name="gender" value="female"> Female</label>
+            </div>
+          </div>
+        </div>
+
+        
+        <div>
+          <div class="form2">
+            <label>Last Name</label>
+            <input type="text" placeholder="Enter your name"required>
+          </div>
+
+          <div class="form2">
+            <label>Phone number</label>
+            <input type="number" placeholder="Enter his nbr"required>
+          </div>
+
+          <div class="form2">
+            <label>Phone number</label>
+            <input type="number" placeholder="Enter her number" required>
+          </div>
+
+          <div class="form2">
+            <label>Address</label>
+            <input type="text" placeholder="Enter your Address"required>
+          </div>
+
+          <div class="form2">
+            <label>Class [For O'level Section]</label>
+            <input type="text" placeholder="Enter the class to join"required>
+          </div>
+
+          <div class="form">
+            <label>For the A'level Section</label>
+            <div class="level">
+              <label><input type="radio" name="level" value="S4"> S4</label>
+              <label><input type="radio" name="level" value="S5"> S5</label>
+              <label><input type="radio" name="level" value="S6"> S6</label>
+             <label ></label>
+             <select><option>MPC</option>
+             <option>PCB</option>
+             <option>SOD</option>
+             <option>CSA</option>
+             <option>BDC</option></select>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      //uploading
+      <div class="form2 uploading">
+        <label>Upload Receipt and Report:</label>
+        <input type="file">
+      </div>
+
+//submit
+      <div class="submit-btn">
+       <a href="www.w3schools.com"> <button type="submit">SUBMIT</button></a>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
